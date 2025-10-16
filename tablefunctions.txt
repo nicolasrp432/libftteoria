@@ -1,0 +1,45 @@
+Funciones libc
+segun el man empezarán con el prefijo ft_.
+
+Function	Description
+ft_isalpha	verifica si el caracter c es alfabetico
+ft_isdigit	verifica si el caracter c es numerico
+ft_isalnum	verifica si el caracter c es alfabetico o numerico
+ft_isascii	verifica si el caracter c está en la tabla ascii
+ft_isprint	verifica si el caracter c es imprimible
+ft_strlen	calcula la longitud de la cadena str
+ft_memset	cambia los valores de los size primeros datos de str por c
+ft_bzero	convierte en nulo los valores de los size primeros datos de str
+ft_memcpy	copia los primeros size valores de str por c
+ft_memmove	copia los primeros size valores de src a dest (hasta si se superponen)
+ft_srtlcpy	copia los primeros size caracteres de src a dest
+ft_strlcat	concatena src en dest hasta que este llegue a su maximosize
+ft_toupper	convierte el caracter c en mayuscula
+ft_tolower	convierte el caracter c en minuscula
+ft_strchr	busca la primera aparición del caracter c en la cadena str
+ft_strrchr	busca la última aparición del caracter c en la cadena str
+ft_strncmp	compara los primeros size de caracteres de las cadenas s1 y s2
+ft_memchr	busca la primera aparición del byte c en str hasta el tamaño maximosize
+ft_memcmp	compara los primeros size de datos de s1 y s2
+ft_strnstr	busca la primera aparición de la subcadena needle en la cadena haystack
+ft_atoi	convierte str en un int
+ft_calloc	asigna Mermoria Dinamica a una string empezada por datos nulos
+ft_strdup	asigna MD a una string que contien str
+
+Funciones adicionales
+Deberás desarrollar un conjunto de funciones que, o no son de la librería *libc, o lo son pero de una forma distinta.
+
+Implementarás las siguientes funciones:
+
+Function	Description
+ft_substr	asigna MD a una string creada a partir del indicestart de s con la longitudlen
+ft_strjoin	asigna MD a una string creada a partir de la concatenación de s1 cocn s2
+ft_strtrim	asigna MD a una string que contiene str sin los caracteres set
+ft_split	asigna MD a un array de strings al separar la string s en substrings con el caracter c como delimitador
+ft_itoa	convierte un n int a una string MD
+ft_striteri	aplica la función f en cada caracter de la cadena s
+ft_putchar_fd	imprime el caracter c al fd
+ft_putstr_fd	imprime la string s al fd
+ft_putendl_fd	imprime s al fd con un salto de linea al final
+ft_putnbr_fd	imprime el numero n al fd
+
